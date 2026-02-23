@@ -1,0 +1,7 @@
+google-cloud-dataproc
+google-cloud-bigquery
+google-cloud-storage
+pytest
+pytest-cov
+flake8
+bandit

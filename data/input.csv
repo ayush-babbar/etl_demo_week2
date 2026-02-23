@@ -1,0 +1,6 @@
+transaction_id,customer_id,amount,currency,transaction_ts
+tx001,cust01,1200,INR,2024-01-01T10:15:00
+tx002,cust02,-50,INR,2024-01-01T11:00:00
+tx003,cust03,560,INR,2024-01-02T09:30:00
+tx004,cust04,0,INR,2024-01-02T12:45:00
+tx005,cust05,999,INR,2024-01-03T18:20:00
